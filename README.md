@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-Official repository for **B-MIM**, accepted at the [MedAGI Workshop](https://medagi2026.github.io/#/call-for-papers) at ** MICCAI 2026 **.
+Official repository for **B-MIM**, accepted at the [MedAGI Workshop](https://medagi2026.github.io/#/call-for-papers) at **MICCAI 2026**.
 
 > Sebastián González¹, Karen Sanchez², José M. Saavedra³, Marcelo Pizarro³, Bernard Ghanem²
 >
