@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data / checkpoints (large files should not be committed to git)
+data/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.nii
+*.nii.gz
+*.dcm
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

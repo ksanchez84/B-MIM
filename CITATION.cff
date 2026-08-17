@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "B-MIM: Biased Masked Image Modeling for Generalizable Segmentation of Fine-Grained Anatomical Structures"
+authors:
+  - family-names: "González"
+    given-names: "Sebastián"
+    affiliation: "Universidad de Chile"
+  - family-names: "Sanchez"
+    given-names: "Karen"
+    affiliation: "King Abdullah University of Science and Technology (KAUST)"
+  - family-names: "Saavedra"
+    given-names: "José M."
+    affiliation: "Universidad de los Andes"
+  - family-names: "Pizarro"
+    given-names: "Marcelo"
+    affiliation: "Universidad de los Andes"
+  - family-names: "Ghanem"
+    given-names: "Bernard"
+    affiliation: "King Abdullah University of Science and Technology (KAUST)"
+date-released: 2026-01-01
+license: MIT
+preferred-citation:
+  type: conference-paper
+  title: "B-MIM: Biased Masked Image Modeling for Generalizable Segmentation of Fine-Grained Anatomical Structures"
+  authors:
+    - family-names: "González"
+      given-names: "Sebastián"
+    - family-names: "Sanchez"
+      given-names: "Karen"
+    - family-names: "Saavedra"
+      given-names: "José M."
+    - family-names: "Pizarro"
+      given-names: "Marcelo"
+    - family-names: "Ghanem"
+      given-names: "Bernard"
+  year: 2026
+  conference:
+    name: "MICCAI 2026 Workshop"

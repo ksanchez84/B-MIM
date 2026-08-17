@@ -1,0 +1,20 @@
+# TODO: add pretraining / downstream configuration.
+# Placeholder values transcribed from the paper for reference:
+pretrain:
+  epochs: 200
+  batch_size: 6
+  optimizer: AdamW
+  lr_warmup_epochs: 10
+  lr_start: 7.5e-4
+  lr_end: 2.0e-6
+  schedule: cosine
+  bmim_p: 0.3  # probability of applying the global [CLS] distillation loss
+
+downstream:
+  folds: 5
+  epochs: 200
+  batch_size: 2
+  optimizer: SGD
+  lr: 1.0e-2
+  lr_poly_exponent: 0.9
+  weight_decay: 3.0e-5

@@ -1,0 +1,10 @@
+# TODO: pin exact versions used for the paper's experiments.
+# Placeholder list based on the described pipeline (3D Swin Transformer + iBOT/B-MIM
+# pretraining, nnU-Net-style downstream decoder, TotalSegmentator-based preprocessing).
+torch
+monai
+nibabel
+numpy
+scikit-image
+totalsegmentator
+nnunetv2
